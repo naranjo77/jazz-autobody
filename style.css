@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -14,7 +15,6 @@ body {
     color: white;
 }
 
-
 /* =========================
    Navigation
    ========================= */
@@ -23,11 +23,8 @@ header {
     position: absolute;
     top: 0;
     left: 0;
-
     width: 100%;
-
     z-index: 1000;
-
     background: linear-gradient(
         to bottom,
         rgba(0, 0, 0, 0.8),
@@ -38,9 +35,7 @@ header {
 nav {
     max-width: 1200px;
     margin: auto;
-
     padding: 25px 30px;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -48,12 +43,9 @@ nav {
 
 nav h1 {
     color: white;
-
     font-size: 22px;
     letter-spacing: 3px;
-
     cursor: default;
-
     transition:
         letter-spacing 0.3s ease,
         color 0.3s ease;
@@ -66,50 +58,36 @@ nav h1:hover {
 
 .nav-links {
     display: flex;
-
     align-items: center;
-
     gap: 30px;
 }
 
 .nav-links a {
     position: relative;
-
     color: white;
-
     text-decoration: none;
-
     font-size: 15px;
-
     padding: 8px 0;
-
     transition:
         color 0.3s ease,
         transform 0.3s ease;
 }
 
-
 /* Animated red line underneath navigation links */
 
 .nav-links a::after {
     content: "";
-
     position: absolute;
-
     left: 0;
     bottom: 0;
-
     width: 0;
     height: 2px;
-
     background-color: #e63939;
-
     transition: width 0.3s ease;
 }
 
 .nav-links a:hover {
     color: #e63939;
-
     transform: translateY(-2px);
 }
 
@@ -117,27 +95,18 @@ nav h1:hover {
     width: 100%;
 }
 
-
 /* Hamburger Button */
 
 .menu-button {
     display: none;
-
     background: rgba(0, 0, 0, 0.35);
-
     border: 1px solid rgba(255, 255, 255, 0.4);
-
     border-radius: 6px;
-
     color: white;
-
     font-size: 26px;
-
     width: 45px;
     height: 42px;
-
     cursor: pointer;
-
     transition:
         background-color 0.3s ease,
         transform 0.3s ease,
@@ -146,12 +115,9 @@ nav h1:hover {
 
 .menu-button:hover {
     background-color: rgba(230, 57, 57, 0.2);
-
     border-color: #e63939;
-
     transform: scale(1.05);
 }
-
 
 /* =========================
    Hero
@@ -159,13 +125,9 @@ nav h1:hover {
 
 .hero {
     position: relative;
-
     min-height: 92vh;
-
     display: flex;
-
     align-items: center;
-
     overflow: hidden;
 
     background-image:
@@ -175,26 +137,20 @@ nav h1:hover {
             rgba(0, 0, 0, 0.62),
             rgba(0, 0, 0, 0.30)
         ),
-        url("images/red-truck.jpg");
+        url("images/hero-shop-bg.png");
 
     background-size: cover;
-
     background-position: center;
-
     padding: 100px 30px 70px;
 }
-
 
 /* Red glow on the right side of the hero */
 
 .hero::before {
     content: "";
-
     position: absolute;
-
     top: 0;
     right: 0;
-
     width: 55%;
     height: 100%;
 
@@ -208,18 +164,14 @@ nav h1:hover {
     pointer-events: none;
 }
 
-
 /* Dark fade at bottom of hero */
 
 .hero::after {
     content: "";
-
     position: absolute;
-
     left: 0;
     right: 0;
     bottom: 0;
-
     height: 150px;
 
     background: linear-gradient(
@@ -231,74 +183,49 @@ nav h1:hover {
     pointer-events: none;
 }
 
-
 .hero-content {
     position: relative;
-
     z-index: 2;
-
     max-width: 1200px;
-
     width: 100%;
-
     margin: auto;
-
     animation: heroFadeIn 1s ease forwards;
 }
-
 
 /* Small title */
 
 .hero .small-title {
     display: inline-block;
-
     font-size: 14px;
-
     letter-spacing: 5px;
-
     margin-bottom: 22px;
-
     color: #e63939;
-
     font-weight: bold;
 }
-
 
 /* Small red line */
 
 .hero .small-title::before {
     content: "";
-
     display: inline-block;
-
     width: 35px;
     height: 2px;
-
     background-color: #e63939;
-
     vertical-align: middle;
-
     margin-right: 12px;
 }
-
 
 /* Main Hero Heading */
 
 .hero h2 {
     font-size: 68px;
-
     line-height: 1.02;
-
     letter-spacing: -2px;
-
     margin-bottom: 25px;
-
     max-width: 750px;
-
     text-shadow:
         0 4px 20px rgba(0, 0, 0, 0.5);
 }
-
 
 /* Makes the period / accent feel more branded */
 
@@ -307,33 +234,23 @@ nav h1:hover {
         0 4px 25px rgba(0, 0, 0, 0.7);
 }
 
-
 /* Hero Description */
 
 .hero p {
     font-size: 18px;
-
     max-width: 520px;
-
     line-height: 1.6;
-
     color: #eeeeee;
 }
-
 
 /* Address */
 
 .address {
     margin-top: 15px;
-
     color: #ffffff;
-
     font-size: 16px;
-
     line-height: 1.5;
-
     opacity: 0.9;
-
     transition: color 0.3s ease;
 }
 
@@ -341,36 +258,27 @@ nav h1:hover {
     color: #e63939;
 }
 
-
 /* Hero Buttons */
 
 .hero-buttons {
     display: flex;
-
     gap: 15px;
-
     margin-top: 35px;
 }
-
 
 /* Small animation when page loads */
 
 @keyframes heroFadeIn {
-
     from {
         opacity: 0;
-
         transform: translateY(25px);
     }
 
     to {
         opacity: 1;
-
         transform: translateY(0);
     }
-
 }
-
 
 /* =========================
    Buttons
@@ -378,19 +286,12 @@ nav h1:hover {
 
 .button {
     display: inline-block;
-
     padding: 15px 25px;
-
     background-color: #e63939;
-
     color: white;
-
     text-decoration: none;
-
     font-weight: bold;
-
     border-radius: 5px;
-
     transition:
         transform 0.3s ease,
         background-color 0.3s ease,
@@ -399,34 +300,25 @@ nav h1:hover {
 
 .button:hover {
     transform: translateY(-3px);
-
     background-color: #ff4b4b;
-
     box-shadow:
         0 8px 25px rgba(230, 57, 57, 0.35);
 }
 
 .button.secondary {
     background-color: rgba(0, 0, 0, 0.25);
-
     color: white;
-
     border: 1px solid rgba(255, 255, 255, 0.8);
-
     backdrop-filter: blur(4px);
 }
 
 .button.secondary:hover {
     background-color: white;
-
     color: #111111;
-
     border-color: white;
-
     box-shadow:
         0 8px 25px rgba(255, 255, 255, 0.15);
 }
-
 
 /* =========================
    Services
@@ -434,25 +326,19 @@ nav h1:hover {
 
 .services {
     background-color: #f5f5f5;
-
     color: #111111;
-
     padding: 100px 30px;
 }
 
 .section-title {
     max-width: 1200px;
-
     margin: 0 auto 50px;
-
     text-align: center;
 }
 
 .section-title p {
     font-size: 13px;
-
     letter-spacing: 4px;
-
     margin-bottom: 12px;
 }
 
@@ -462,23 +348,16 @@ nav h1:hover {
 
 .services-container {
     max-width: 1200px;
-
     margin: auto;
-
     display: grid;
-
     grid-template-columns: repeat(4, 1fr);
-
     gap: 20px;
 }
 
 .service-card {
     background-color: white;
-
     padding: 35px 25px;
-
     border: 1px solid #dddddd;
-
     transition:
         transform 0.3s ease,
         border-color 0.3s ease;
@@ -486,22 +365,18 @@ nav h1:hover {
 
 .service-card:hover {
     transform: translateY(-5px);
-
     border-color: #e63939;
 }
 
 .service-card h3 {
     font-size: 21px;
-
     margin-bottom: 15px;
 }
 
 .service-card p {
     color: #555555;
-
     line-height: 1.6;
 }
-
 
 /* =========================
    Why Us
@@ -509,59 +384,42 @@ nav h1:hover {
 
 .why-us {
     background-color: #111111;
-
     color: white;
-
     padding: 110px 30px;
 }
 
 .why-us-content {
     max-width: 1200px;
-
     margin: auto;
-
     display: grid;
-
     grid-template-columns: 1fr 1fr;
-
     gap: 80px;
-
     align-items: center;
 }
 
 .why-us-text h2 {
     font-size: 52px;
-
     line-height: 1.1;
-
     margin-bottom: 30px;
 }
 
 .why-us-text p:not(.small-title) {
     color: #cccccc;
-
     line-height: 1.7;
-
     margin-bottom: 20px;
-
     max-width: 500px;
 }
 
 .why-us-cards {
     display: grid;
-
     grid-template-columns: 1fr 1fr;
-
     gap: 20px;
 }
 
 .why-card {
     border: 1px solid #333333;
-
     padding: 30px;
-
     min-height: 190px;
-
     transition:
         border-color 0.3s ease,
         transform 0.3s ease;
@@ -569,30 +427,24 @@ nav h1:hover {
 
 .why-card:hover {
     border-color: #e63939;
-
     transform: translateY(-5px);
 }
 
 .why-card h3 {
     font-size: 14px;
-
     color: #e63939;
-
     margin-bottom: 20px;
 }
 
 .why-card h4 {
     font-size: 20px;
-
     margin-bottom: 12px;
 }
 
 .why-card p {
     color: #aaaaaa;
-
     line-height: 1.6;
 }
-
 
 /* =========================
    Gallery
@@ -600,51 +452,36 @@ nav h1:hover {
 
 .gallery {
     background-color: #f5f5f5;
-
     color: #111111;
-
     padding: 100px 30px;
 }
 
 .gallery-description {
     max-width: 600px;
-
     margin: 20px auto 0;
-
     color: #666666;
-
     line-height: 1.6;
 }
 
 .gallery-container {
     max-width: 1200px;
-
     margin: 50px auto 0;
-
     display: grid;
-
     grid-template-columns: 1fr 1fr;
-
     gap: 20px;
 }
 
 .gallery-item {
     position: relative;
-
     overflow: hidden;
-
     background-color: #111111;
 }
 
 .gallery-item img {
     width: 100%;
-
     height: 400px;
-
     object-fit: cover;
-
     display: block;
-
     transition: transform 0.4s ease;
 }
 
@@ -654,35 +491,26 @@ nav h1:hover {
 
 .gallery-caption {
     position: absolute;
-
     bottom: 0;
-
     left: 0;
-
     right: 0;
-
     padding: 25px;
-
     background: linear-gradient(
         transparent,
         rgba(0, 0, 0, 0.85)
     );
-
     color: white;
 }
 
 .gallery-caption h3 {
     font-size: 21px;
-
     margin-bottom: 5px;
 }
 
 .gallery-caption p {
     font-size: 14px;
-
     color: #dddddd;
 }
-
 
 /* =========================
    Reviews
@@ -690,9 +518,7 @@ nav h1:hover {
 
 .reviews {
     background-color: #111111;
-
     color: white;
-
     padding: 100px 30px;
 }
 
@@ -702,47 +528,34 @@ nav h1:hover {
 
 .rating {
     display: flex;
-
     justify-content: center;
-
     align-items: center;
-
     gap: 12px;
-
     color: #cccccc;
 }
 
 .rating span:first-child {
     font-size: 30px;
-
     font-weight: bold;
-
     color: white;
 }
 
 .stars {
     letter-spacing: 3px;
-
     color: #e63939;
 }
 
 .reviews-container {
     max-width: 1200px;
-
     margin: 50px auto 0;
-
     display: grid;
-
     grid-template-columns: repeat(2, 1fr);
-
     gap: 20px;
 }
 
 .review-card {
     border: 1px solid #333333;
-
     padding: 35px;
-
     transition:
         border-color 0.3s ease,
         transform 0.3s ease;
@@ -750,23 +563,18 @@ nav h1:hover {
 
 .review-card:hover {
     border-color: #e63939;
-
     transform: translateY(-5px);
 }
 
 .review-stars {
     letter-spacing: 4px;
-
     margin-bottom: 20px;
-
     color: #e63939;
 }
 
 .review-card p {
     color: #cccccc;
-
     line-height: 1.7;
-
     margin-bottom: 25px;
 }
 
@@ -776,16 +584,13 @@ nav h1:hover {
 
 .reviews-button {
     text-align: center;
-
     margin-top: 45px;
 }
 
 .review-button {
     background-color: white;
-
     color: black;
 }
-
 
 /* =========================
    About
@@ -793,23 +598,16 @@ nav h1:hover {
 
 .about {
     background-color: #f5f5f5;
-
     color: #111111;
-
     padding: 110px 30px;
 }
 
 .about-container {
     max-width: 1200px;
-
     margin: auto;
-
     display: grid;
-
     grid-template-columns: 1fr 1fr;
-
     gap: 80px;
-
     align-items: center;
 }
 
@@ -817,89 +615,63 @@ nav h1:hover {
     width: 100%;
 }
 
-
 /* Hours Box */
 
 .about-image-placeholder {
     width: 100%;
-
     min-height: 500px;
-
     background-color: #222222;
-
     color: white;
-
     padding: 50px;
-
     display: flex;
-
     flex-direction: column;
-
     justify-content: center;
-
     align-items: flex-start;
-
     text-align: left;
 }
 
 .about-image-placeholder h3 {
     font-size: 32px;
-
     letter-spacing: 4px;
-
     margin-bottom: 35px;
 }
 
 .about-image-placeholder p {
     font-size: 15px;
-
     color: #aaaaaa;
-
     margin-top: 18px;
-
     margin-bottom: 5px;
 }
 
 .about-image-placeholder strong {
     font-size: 20px;
-
     font-weight: normal;
 }
-
 
 /* About Text */
 
 .about-content h2 {
     font-size: 52px;
-
     line-height: 1.1;
-
     margin-bottom: 30px;
 }
 
 .about-content > p:not(.small-title) {
     color: #555555;
-
     line-height: 1.7;
-
     margin-bottom: 20px;
-
     max-width: 520px;
 }
 
 .about-info {
     display: flex;
-
     gap: 50px;
-
     margin-top: 35px;
 }
 
 .about-info div {
     display: flex;
-
     flex-direction: column;
-
     gap: 8px;
 }
 
@@ -911,80 +683,61 @@ nav h1:hover {
     color: #666666;
 }
 
-
 /* =========================
    Contact
    ========================= */
 
 .contact {
     background-color: #f5f5f5;
-
     color: #111111;
-
     padding: 110px 30px;
 }
 
 .contact-container {
     max-width: 1200px;
-
     margin: auto;
-
     display: grid;
-
     grid-template-columns: 1fr 1fr;
-
     gap: 80px;
 }
 
 .contact-heading h2 {
     font-size: 60px;
-
     line-height: 1.05;
-
     margin-bottom: 25px;
 }
 
 .contact-heading > p:not(.small-title) {
     max-width: 450px;
-
     color: #555555;
-
     line-height: 1.7;
 }
 
 .contact-info {
     display: flex;
-
     flex-direction: column;
-
     gap: 35px;
 }
 
 .contact-item {
     border-bottom: 1px solid #cccccc;
-
     padding-bottom: 30px;
 }
 
 .contact-item h3 {
     font-size: 18px;
-
     margin-bottom: 12px;
 }
 
 .contact-item p {
     color: #555555;
-
     line-height: 1.6;
-
     margin-bottom: 15px;
 }
 
 .contact-item a {
     color: #111111;
-
     text-decoration: none;
-
     font-weight: bold;
 }
 
@@ -994,7 +747,6 @@ nav h1:hover {
 
 .contact-link {
     display: inline-block;
-
     margin-top: 5px;
 }
 
@@ -1002,60 +754,45 @@ nav h1:hover {
     margin-top: 5px;
 }
 
-
 /* =========================
    Footer
    ========================= */
 
 .footer {
     background-color: #0a0a0a;
-
     color: white;
-
     padding: 70px 30px 25px;
 }
 
 .footer-container {
     max-width: 1200px;
-
     margin: auto;
-
     display: grid;
-
     grid-template-columns: 2fr 1fr 1fr;
-
     gap: 50px;
 }
 
 .footer-brand h2 {
     font-size: 22px;
-
     letter-spacing: 2px;
-
     margin-bottom: 15px;
 }
 
 .footer-brand p {
     color: #999999;
-
     max-width: 300px;
-
     line-height: 1.6;
 }
 
 .footer-links {
     display: flex;
-
     flex-direction: column;
-
     gap: 12px;
 }
 
 .footer-links a {
     color: #cccccc;
-
     text-decoration: none;
-
     transition: color 0.3s ease;
 }
 
@@ -1065,47 +802,35 @@ nav h1:hover {
 
 .footer-contact {
     display: flex;
-
     flex-direction: column;
-
     gap: 15px;
 }
 
 .footer-contact a {
     color: white;
-
     text-decoration: none;
-
     font-weight: bold;
 }
 
 .footer-contact p {
     color: #999999;
-
     line-height: 1.6;
 }
 
 .footer-bottom {
     max-width: 1200px;
-
     margin: 50px auto 0;
-
     padding-top: 20px;
-
     border-top: 1px solid #222222;
-
     color: #777777;
-
     font-size: 13px;
 }
-
 
 /* =========================
    Tablet
    ========================= */
 
 @media (max-width: 900px) {
-
     .services-container {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -1113,9 +838,7 @@ nav h1:hover {
     .hero h2 {
         font-size: 58px;
     }
-
 }
-
 
 /* =========================
    Mobile
@@ -1135,13 +858,11 @@ nav h1:hover {
 
     nav {
         position: relative;
-
         padding: 20px;
     }
 
     nav h1 {
         font-size: 19px;
-
         letter-spacing: 2px;
     }
 
@@ -1151,30 +872,18 @@ nav h1:hover {
 
     .nav-links {
         display: none;
-
         position: absolute;
-
         top: 70px;
-
         left: 0;
-
         right: 0;
-
         flex-direction: column;
-
         align-items: stretch;
-
         gap: 0;
-
         background-color: rgba(17, 17, 17, 0.97);
-
         padding: 10px 0;
-
         border-top: 1px solid #333333;
-
         box-shadow:
             0 10px 30px rgba(0, 0, 0, 0.4);
-
         z-index: 1000;
     }
 
@@ -1184,7 +893,6 @@ nav h1:hover {
 
     .nav-links a {
         width: 100%;
-
         padding: 15px 25px;
     }
 
@@ -1192,22 +900,17 @@ nav h1:hover {
         display: none;
     }
 
-
     /* Hero */
 
     .hero {
         min-height: 92vh;
-
         text-align: center;
-
         padding: 110px 20px 70px;
-
         background-position: center;
     }
 
     .hero::before {
         width: 100%;
-
         background:
             radial-gradient(
                 circle at center,
@@ -1222,27 +925,22 @@ nav h1:hover {
 
     .hero-content {
         display: flex;
-
         flex-direction: column;
-
         align-items: center;
     }
 
     .hero .small-title {
         font-size: 12px;
-
         letter-spacing: 4px;
     }
 
     .hero .small-title::before {
         width: 25px;
-
         margin-right: 8px;
     }
 
     .hero h2 {
         font-size: 45px;
-
         letter-spacing: -1px;
     }
 
@@ -1256,18 +954,14 @@ nav h1:hover {
 
     .hero-buttons {
         justify-content: center;
-
         flex-direction: column;
-
         width: 100%;
-
         max-width: 350px;
     }
 
     .hero-buttons .button {
         width: 100%;
     }
-
 
     /* Gallery */
 
@@ -1279,7 +973,6 @@ nav h1:hover {
         height: 350px;
     }
 
-
     /* Reviews */
 
     .reviews-container {
@@ -1290,12 +983,10 @@ nav h1:hover {
         flex-wrap: wrap;
     }
 
-
     /* Why Us */
 
     .why-us-content {
         grid-template-columns: 1fr;
-
         gap: 50px;
     }
 
@@ -1307,26 +998,21 @@ nav h1:hover {
         grid-template-columns: 1fr;
     }
 
-
     /* About */
 
     .about-container {
         grid-template-columns: 1fr;
-
         gap: 50px;
     }
 
     .about-image-placeholder {
         min-height: 450px;
-
         padding: 40px;
     }
 
     .about-image-placeholder h3 {
         font-size: 30px;
-
         letter-spacing: 4px;
-
         margin-bottom: 30px;
     }
 
@@ -1344,16 +1030,13 @@ nav h1:hover {
 
     .about-info {
         flex-direction: column;
-
         gap: 20px;
     }
-
 
     /* Contact */
 
     .contact-container {
         grid-template-columns: 1fr;
-
         gap: 50px;
     }
 
@@ -1361,21 +1044,17 @@ nav h1:hover {
         font-size: 45px;
     }
 
-
     /* Footer */
 
     .footer-container {
         grid-template-columns: 1fr;
-
         gap: 35px;
     }
 
     .footer-bottom {
         margin-top: 35px;
     }
-
 }
-
 
 /* =========================
    Small Phones
@@ -1398,5 +1077,4 @@ nav h1:hover {
     .about-content h2 {
         font-size: 38px;
     }
-
 }
