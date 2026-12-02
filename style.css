@@ -137,11 +137,11 @@ nav h1:hover {
             rgba(0, 0, 0, 0.62),
             rgba(0, 0, 0, 0.30)
         ),
-        url("images/hero-shop-bg.png");
+        url("images/hero-shop-bg.jpg");
 
-    background-size: cover;
-    background-position: center;
-    padding: 100px 30px 70px;
+        background-size: cover;
+        background-position: center;
+        padding: 100px 30px 70px;
 }
 
 /* Red glow on the right side of the hero */
